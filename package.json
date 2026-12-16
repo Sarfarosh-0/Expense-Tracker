@@ -14,6 +14,16 @@
     "dev:server": "npm run dev --workspace @expense-tracker/server",
     "build": "npm run build --workspace @expense-tracker/client && npm run build --workspace @expense-tracker/server",
     "start": "npm run start --workspace @expense-tracker/server",
-    "typecheck": "npm run typecheck --workspace @expense-tracker/client && npm run typecheck --workspace @expense-tracker/server"
+    "typecheck": "npm run typecheck --workspace @expense-tracker/client && npm run typecheck --workspace @expense-tracker/server",
+    "lint": "npm run lint --workspace @expense-tracker/client && npm run lint --workspace @expense-tracker/server"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "globals": "^17.15.0",
+    "typescript-eslint": "^8.76.0"
   }
 }
