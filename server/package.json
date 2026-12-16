@@ -10,9 +10,11 @@
     "start": "node dist/index.js",
     "lint": "eslint .",
     "test": "vitest run",
-    "typecheck": "tsc -p tsconfig.test.json"
+    "typecheck": "tsc -p tsconfig.test.json",
+    "measure:bcrypt": "node scripts/measure-bcrypt.mjs"
   },
   "dependencies": {
+    "bcrypt": "^6.0.0",
     "express": "^5.3.0"
   },
   "devDependencies": {
