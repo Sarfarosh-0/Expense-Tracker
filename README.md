@@ -70,6 +70,15 @@ Express serves the built React app from `client/dist` and the API from the same 
 
 **Security:** never commit `.env`, database passwords, JWT secrets, or Render environment values. Rotate any credential that is exposed.
 
+## Password Hashing
+
+Passwords use **bcrypt at cost 10**. In Phase 0 the cost-12 login time was measured on the Render free instance (17 Dec 2026, Node v24.24.0, linux x64, 3 rounds):
+
+- hash: median 1503.02 ms (mean 1505.18 ms)
+- compare: median 1499.46 ms (mean 1530.71 ms)
+
+At about 1.5 seconds per compare on the free tier, cost 12 is too slow, so the SRS-approved fallback to cost 10 applies. Cost 10 is about 4x faster (local cost-10 compare median 195.42 ms; Render expected about 0.38 s). Run `npm run measure:bcrypt` to measure; add `--workspace @expense-tracker/server -- --cost=12` to compare against cost 12.
+
 ## Scripts
 
 | Command                  | Description                                      |
@@ -83,7 +92,7 @@ Express serves the built React app from `client/dist` and the API from the same 
 | `npm run lint`           | Run ESLint for both workspaces                   |
 | `npm run format`         | Format the repository with Prettier              |
 | `npm run format:check`   | Check formatting without changing files          |
-| `npm run measure:bcrypt` | Measure bcrypt cost-12 hash/compare timing       |
+| `npm run measure:bcrypt` | Measure bcrypt cost-10 hash/compare timing       |
 
 ## Git Workflow
 
