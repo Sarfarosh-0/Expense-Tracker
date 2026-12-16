@@ -72,17 +72,18 @@ Express serves the built React app from `client/dist` and the API from the same 
 
 ## Scripts
 
-| Command                | Description                                      |
-| ---------------------- | ------------------------------------------------ |
-| `npm run dev:client`   | Start the Vite development server                |
-| `npm run dev:server`   | Start Express with TypeScript watch mode         |
-| `npm run build`        | Build the client and server for production       |
-| `npm start`            | Start the built Express server                   |
-| `npm test`             | Run client and server tests with Vitest          |
-| `npm run typecheck`    | Run TypeScript type-checking for both workspaces |
-| `npm run lint`         | Run ESLint for both workspaces                   |
-| `npm run format`       | Format the repository with Prettier              |
-| `npm run format:check` | Check formatting without changing files          |
+| Command                  | Description                                      |
+| ------------------------ | ------------------------------------------------ |
+| `npm run dev:client`     | Start the Vite development server                |
+| `npm run dev:server`     | Start Express with TypeScript watch mode         |
+| `npm run build`          | Build the client and server for production       |
+| `npm start`              | Start the built Express server                   |
+| `npm test`               | Run client and server tests with Vitest          |
+| `npm run typecheck`      | Run TypeScript type-checking for both workspaces |
+| `npm run lint`           | Run ESLint for both workspaces                   |
+| `npm run format`         | Format the repository with Prettier              |
+| `npm run format:check`   | Check formatting without changing files          |
+| `npm run measure:bcrypt` | Measure bcrypt cost-12 hash/compare timing       |
 
 ## Git Workflow
 
