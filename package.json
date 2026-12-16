@@ -15,6 +15,7 @@
     "build": "npm run build --workspace @expense-tracker/client && npm run build --workspace @expense-tracker/server",
     "start": "npm run start --workspace @expense-tracker/server",
     "test": "npm run test --workspace @expense-tracker/client && npm run test --workspace @expense-tracker/server",
+    "measure:bcrypt": "npm run measure:bcrypt --workspace @expense-tracker/server",
     "typecheck": "npm run typecheck --workspace @expense-tracker/client && npm run typecheck --workspace @expense-tracker/server",
     "lint": "npm run lint --workspace @expense-tracker/client && npm run lint --workspace @expense-tracker/server",
     "format": "prettier --write .",
