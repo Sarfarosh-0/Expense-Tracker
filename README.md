@@ -6,11 +6,11 @@ A personal finance management web application designed to help users track daily
 
 This project uses one GitHub repository and three branch types.
 
-| Branch | Purpose |
-|---|---|
-| `main` | Production branch. Receives merges only from `dev`. A merge into `main` is intended to trigger the production deployment. |
-| `dev` | Integration branch. All feature work lands here first through pull requests. |
-| `feature/*` | Short-lived branches created from `dev` for one logical change (for example, `feature/transactions`). |
+| Branch      | Purpose                                                                                                                   |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------- |
+| `main`      | Production branch. Receives merges only from `dev`. A merge into `main` is intended to trigger the production deployment. |
+| `dev`       | Integration branch. All feature work lands here first through pull requests.                                              |
+| `feature/*` | Short-lived branches created from `dev` for one logical change (for example, `feature/transactions`).                     |
 
 ### Workflow
 
