@@ -30,4 +30,5 @@ Direct pushes to `main` are not part of the intended workflow.
 
 Remote branch protection cannot be verified from the local repository. The repository is public, so branch protection rules are available on the GitHub plan in use.
 
-Current Phase 0 working branch: `feature/phase-0-setup` (created from `dev`; local only until the project owner pushes it).
+Current Phase 0 working branch: `feature/phase-0-setup` (created from `dev`; local only until the project owner pushes it)
+
