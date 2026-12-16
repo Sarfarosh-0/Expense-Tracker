@@ -3,7 +3,7 @@ import { performance } from 'node:perf_hooks';
 
 import bcrypt from 'bcrypt';
 
-const DEFAULT_COST = 12;
+const DEFAULT_COST = 10;
 const DEFAULT_ROUNDS = 5;
 const WARMUP_ROUNDS = 1;
 // Fixed dummy input for timing only; never a real credential.
