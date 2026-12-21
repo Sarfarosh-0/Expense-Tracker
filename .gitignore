@@ -29,3 +29,6 @@ AGENTS.md
 .idea/
 .DS_Store
 Thumbs.db
+
+# Build log
+BuildLog.md
