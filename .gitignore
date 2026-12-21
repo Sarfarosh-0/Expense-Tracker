@@ -20,8 +20,15 @@ logs/
 *.log
 npm-debug.log*
 
+# Local workspace docs and agent instructions (never tracked)
+docs/
+AGENTS.md
+
 # Editor and OS files
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Build log
+BuildLog.md
